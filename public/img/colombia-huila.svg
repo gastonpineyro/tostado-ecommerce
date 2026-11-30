@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#e7dfc6"/><circle cx="200" cy="210" r="150" fill="#fff" opacity=".35"/>
+  <path d="M130 90 h140 l18 230 a14 14 0 0 1 -14 15 h-148 a14 14 0 0 1 -14 -15z" fill="#f6efe6" stroke="#2b1a12" stroke-width="5"/>
+  <path d="M130 90 l10 -22 h120 l10 22" fill="#e9dccb" stroke="#2b1a12" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="150" y="160" width="100" height="110" rx="8" fill="#c2862f"/>
+  <ellipse cx="200" cy="200" rx="18" ry="26" fill="#2b1a12" transform="rotate(25 200 200)"/>
+  <path d="M192 180 c10 8 4 28 16 40" stroke="#c2862f" stroke-width="4" fill="none"/>
+  <text x="200" y="255" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#fff">COLOMBIA</text></svg>
